@@ -1,0 +1,56 @@
+@import "tailwindcss";
+
+@theme inline {
+  --animate-cell-ripple: cell-ripple var(--duration, 200ms) ease-out none 1
+  var(--delay, 0ms);
+
+  @keyframes cell-ripple {
+    0% {
+      opacity: 0.4;
+    }
+    50% {
+      opacity: 0.8;
+    }
+    100% {
+      opacity: 0.4;
+    }
+  }
+}
+
+body{
+  background-color: black;
+}
+
+html{
+  scroll-behavior: smooth;
+}
+section {
+  /* scroll-margin-top: -100px; adjust depending on navbar height */
+}
+.features{
+  scroll-margin-top: -100px ;
+}
+.pricing{
+  scroll-margin-top: -200px ;
+}
+.testimonials{
+  scroll-margin-top: -220px ;
+}
+#testimonials {
+  margin-bottom: 0;
+  padding-bottom: 0;
+}
+
+#contact {
+  margin-top: -4px;
+  padding-top: 5px;
+  margin-bottom: 0;
+  padding-bottom: 5px;
+  border-top: 2px solid orangered;
+}
+
+footer {
+  margin-top: 0;
+  padding-top: 0;
+}
+
