@@ -5,7 +5,7 @@
 [![Tailwind CSS v4](https://img.shields.io/badge/Tailwind_CSS-v4.0-38B2AC?logo=tailwindcss&logoColor=white&style=flat-square)](https://tailwindcss.com/)
 [![Motion](https://img.shields.io/badge/Motion-12.2-black?logo=framer&logoColor=white&style=flat-square)](https://motion.dev/)
 [![React Router](https://img.shields.io/badge/React_Router-v7.9-CA4245?logo=reactrouter&logoColor=white&style=flat-square)](https://reactrouter.com/)
-[![License](https://img.shields.io/badge/License-MIT-green?style=flat-square)](#-license)
+[![Made by Faizan-Fr-Dev](https://img.shields.io/badge/Made%20by-Faizan--Fr--Dev-orange?style=flat-square)](https://github.com/Faizan-Fr-Dev)
 
 **FaiDev** is a modern, high-converting SaaS landing page template and subscription management web application. Engineered using the latest frontend stack, it features immersive interactive micro-animations (such as interactive ripple backgrounds, cards with active hover effects, and responsive layout adapters) designed to provide an elite, premium user experience.
 
@@ -136,6 +136,6 @@ Contributions are what make the open source community such an amazing place to l
 
 ---
 
-## 📄 License
+## 👤 Author
 
-Distributed under the MIT License. See `LICENSE` for more information.
+Made with ❤️ by [Faizan-Fr-Dev](https://github.com/Faizan-Fr-Dev)
